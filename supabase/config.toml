@@ -1,0 +1,4 @@
+project_id = "mvzkstfjyhmnoerawnvm"
+
+[functions.aurea-chat]
+verify_jwt = true
